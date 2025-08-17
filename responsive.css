@@ -1,0 +1,17 @@
+@media screen and (max-width: 900px) {
+  body {
+    background-color: antiquewhite;
+  }
+  .slider {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 600px) {
+    body {
+      background-color: antiquewhite;
+    }
+    .slider {
+      grid-template-columns: 1fr;
+    }
+  }
+}
